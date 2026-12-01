@@ -1,0 +1,197 @@
+{
+  "version": "2026-12-01",
+  "targetSkill": "beke-training-video",
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "container": "mp4",
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "crf": 14,
+    "jpegQuality": 98,
+    "cssViewport": [
+      1280,
+      720
+    ],
+    "deviceScaleFactor": 1.5,
+    "requireNativeFrames": true
+  },
+  "brand": {
+    "logo": "assets/logo_color.png",
+    "presenter": "assets/huangshuai.png",
+    "type": [
+      "assets/BEKEType-Bold.otf",
+      "assets/BEKEType-Regular.otf",
+      "assets/BEKEType-Light.otf"
+    ],
+    "layoutTheme": "assets/theme.ts",
+    "logoSlate": {
+      "introFrames": 30,
+      "outroFrames": 30,
+      "background": "#FFFFFF",
+      "logoWidthPx": 525,
+      "narration": false,
+      "captions": false,
+      "cornerLogo": false
+    },
+    "bodyCorner": {
+      "rightPx": 105,
+      "topPx": 65,
+      "widthPx": 158
+    },
+    "standard9x16": [
+      375,
+      667
+    ],
+    "secondary9x16": [
+      300,
+      533
+    ]
+  },
+  "palette": {
+    "canvas": "#F5F9FC",
+    "bodyInk": "#102D42",
+    "accent": "#06A4FF",
+    "brandDark": "#0B74C7",
+    "priceDark": "#082F4E",
+    "constructionChapter": "#E2EEEA",
+    "constructionInk": "#094E41",
+    "shengduGreen": "#025E49"
+  },
+  "captions": {
+    "color": "#000000",
+    "boxed": false,
+    "outlinePx": 0,
+    "shadowPx": 0,
+    "bottomPx": 46,
+    "fontSizePx": 42,
+    "exampleFont": "Microsoft YaHei",
+    "maxLineIdeographs": 20,
+    "frameOrigin": "final-timeline",
+    "darkSceneTreatment": "把画面下缘做连续渐浅，字幕本身保持透明无描边"
+  },
+  "timing": {
+    "introOffsetFrames": 30,
+    "matchWords": true,
+    "slab": {
+      "barInSec": 0.22,
+      "afterBarPunchSec": 0.2
+    },
+    "numberCounter": {
+      "spinSec": 1.15,
+      "pulseSec": 0.26,
+      "lateUnitSec": 0.83,
+      "unitFadeSec": 0.31
+    },
+    "map": {
+      "growSec": 0.6,
+      "pinDropSec": 0.25,
+      "reboundSec": 0.28,
+      "textSlideSec": 0.22
+    },
+    "chapterHandoff": {
+      "chapterEnterSec": 0.25,
+      "transitionAtSec": 1.17,
+      "transitionSec": 0.34,
+      "presenterAtSec": 1.19,
+      "presenterInSec": 0.33
+    }
+  },
+  "external": {
+    "requiredForEncode": [
+      "FFmpeg",
+      "FFprobe"
+    ],
+    "rendererAlternatives": [
+      "Remotion",
+      "Node.js + Chromium DevTools"
+    ],
+    "motionCardSource": "video-talkcraft/references/cards",
+    "narration": "优先采用用户录音；需要配音时可用 zh-CN-YunyangNeural 等经确认的普通话男声",
+    "projectOnly": [
+      "真实区位底图及核验后的 POI",
+      "本期实景和户型原图",
+      "由品牌官网或官方资料取得的本期 Logo",
+      "口播稿、音轨、字级锚点"
+    ]
+  },
+  "motionRoutes": [
+    [
+      "impact-open-title",
+      "开场问题",
+      "保留真人构图，整句落位，末词着贝壳蓝"
+    ],
+    [
+      "slab-punch-title",
+      "整装权益、工期口播重点",
+      "引导句先现，斜块铺开后关键字弹入"
+    ],
+    [
+      "number-slab-pop",
+      "装修标准等单一数字重拍",
+      "底块先落，数字后弹，单位晚半拍"
+    ],
+    [
+      "number-counter",
+      "均价、首付等双数字",
+      "各自跟读点从零滚至目标；均价保留小数、出头，首付保留起"
+    ],
+    [
+      "map-route-pin",
+      "真实地图和周边配套",
+      "底图、线、钉、标签同坐标；商超 Logo 独立亮相"
+    ],
+    [
+      "news-card-desk",
+      "真实资料、园林和架空层；并排比较",
+      "白边细框、错峰滑入、轻倾，后续继续推进和高亮"
+    ],
+    [
+      "word-relay-filmstrip",
+      "配置品牌与逐项走读",
+      "胶片滚动一格，当前品牌和类别切换；最后停看清单"
+    ],
+    [
+      "motion-blur-slam-in",
+      "报价核对、政策条件",
+      "快速飞入，速度归零时模糊归零，停稳留读数"
+    ],
+    [
+      "numbered-step-stack",
+      "带看三步复述",
+      "品牌色编号和短条错峰落位"
+    ],
+    [
+      "chip-grid-single-select",
+      "户型候选",
+      "读到面积时选中对应项，弱化其他项，随后进入原图"
+    ],
+    [
+      "chapter-title-card",
+      "整装权益进入配置段",
+      "短章节卡让位；全幅方形圣都 Logo 与真人位交接"
+    ],
+    [
+      "color-slam-beat-card",
+      "追加装修预算冲突",
+      "纯色硬切用一次，搭配对应证据图"
+    ],
+    [
+      "orbit-drift",
+      "长停留的图纸或总平",
+      "底图小幅环绕，数字和字幕保持稳定"
+    ],
+    [
+      "stage-keyframe-tour",
+      "户型局部及总平巡游",
+      "按真实内容坐标推到局部再拉开"
+    ],
+    [
+      "behind-text-title",
+      "仅在明确需要且有真人抠像时可选",
+      "当前贝壳收尾使用常规署名和两句文字"
+    ]
+  ]
+}
